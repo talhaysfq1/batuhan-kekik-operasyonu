@@ -1,22 +1,29 @@
-# Batuhan: Kekik Operasyonu — kaynak kod
+# Batuhan: Kekik Operasyonu
 
-Godot 4 ile yapılmış 3D komedi/troll oyunu: 10 bölüm, 76 sıralı görev, iki okul kanadı ve arka bahçe.
+Açık kaynak 3D komedi/troll oyunu — **Godot 4**. Batuhan okulda absürt görevleri sırayla tamamlar: 10 bölüm, 76 sıralı görev, iki okul kanadı ve arka bahçe.
 
-Bu repoda oyunun **oynanabilir LITE sürümü** ve kaynak kodu var.
+## Oynatma
 
-## Dosyalar
-
-- `batuhan-kekik-operasyonu-LITE.zip` — **oynanabilir sürüm (23 MB)**. Tüm ses ve görseller dahil; sesler 16 kbps MP3'e, görseller WebP'ye sıkıştırıldı ve müzikler 80 saniyelik döngülere kırpıldı.
-- `batuhan-kekik-operasyonu-kaynak.zip` — yalnızca kaynak kod (106 KB), asset'ler hariç.
-
-## Çalıştırma
-
-1. `batuhan-kekik-operasyonu-LITE.zip` dosyasını çıkartın.
+1. `batuhan-kekik-operasyonu-LITE.zip` dosyasını indirip çıkartın.
 2. Godot 4 ile `project.godot` dosyasını açın.
-3. `WASD` hareket, fare bakış, `Space` zıpla, `E` etkileşim/diyalog, `Esc` fareyi serbest bırak.
+3. `WASD` hareket, fare bakış, `Space` zıpla, `E` etkileşim / diyalog, `Esc` fareyi serbest bırak.
 
-## Neden LITE?
+Zip'in içinde oyunun tamamı var: kaynak kod (`scripts/`, `scenes/`, `ui/`, `test/`, `data/`) ve sıkıştırılmış asset'ler.
 
-Orijinal proje 8 GB (6,4 GB WAV ses + 173 MB PNG). GitHub tarayıcı yüklemesinde dosya sınırı 25 MiB olduğu için sesler sıkıştırıldı ve müzikler kısa döngülere indirildi. Orijinal dosyalar olduğu gibi korunmuştur.
+## LITE sürümü hakkında
 
-Lisans: tüm hakları saklıdır.
+Orijinal proje yaklaşık 8 GB'tı (6,4 GB WAV ses + 173 MB PNG). GitHub'ın tarayıcı yükleme sınırı 25 MiB olduğu için bu sürümde:
+
+- sesler 16 kbps mono MP3'e sıkıştırıldı,
+- müzikler 80 saniyelik döngülere kırpıldı,
+- görseller WebP'ye çevrildi.
+
+Oyun olduğu gibi açılıp oynanabilir; fark yalnızca ses kalitesi ve müzik döngülerindedir.
+
+## Katkı yapmak
+
+Fork edin, bir branch açın ve pull request gönderin. Kaynak kod zip'in içinde; düzenlemek için çıkartmanız yeterli.
+
+## Lisans
+
+**MIT** — detaylar için `LICENSE` dosyasına bakın.
