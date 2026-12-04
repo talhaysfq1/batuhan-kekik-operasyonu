@@ -2,22 +2,21 @@
 
 Godot 4 ile yapılmış 3D komedi/troll oyunu: 10 bölüm, 76 sıralı görev, iki okul kanadı ve arka bahçe.
 
-Bu repo yalnızca **kaynak kodu** içerir. Oyunun çalışması için gereken `assets/` klasörü (6,6 GB ses ve görsel dosyası) GitHub'ın dosya boyutu sınırı nedeniyle dahil edilmemiştir.
+Bu repoda oyunun **oynanabilir LITE sürümü** ve kaynak kodu var.
 
-## Kullanım
+## Dosyalar
 
-1. `batuhan-kekik-operasyonu-kaynak.zip` dosyasını çıkartın.
+- `batuhan-kekik-operasyonu-LITE.zip` — **oynanabilir sürüm (23 MB)**. Tüm ses ve görseller dahil; sesler 16 kbps MP3'e, görseller WebP'ye sıkıştırıldı ve müzikler 80 saniyelik döngülere kırpıldı.
+- `batuhan-kekik-operasyonu-kaynak.zip` — yalnızca kaynak kod (106 KB), asset'ler hariç.
+
+## Çalıştırma
+
+1. `batuhan-kekik-operasyonu-LITE.zip` dosyasını çıkartın.
 2. Godot 4 ile `project.godot` dosyasını açın.
-3. Oyunun çalışması için `assets/` klasörünü kaynak kodun yanına ekleyin.
-4. `WASD` hareket, fare bakış, `Space` zıpla, `E` etkileşim/diyalog, `Esc` fareyi serbest bırak.
+3. `WASD` hareket, fare bakış, `Space` zıpla, `E` etkileşim/diyalog, `Esc` fareyi serbest bırak.
 
-## İçerik
+## Neden LITE?
 
-- `scenes/` — sahne dosyaları
-- `scripts/` — oyun mantığı (GameState, DialogData, environment_builder vb.)
-- `ui/` — arayüz
-- `test/` — test sahneleri
-- `data/` — veri dosyaları
-- `project.godot` — proje ayarları
+Orijinal proje 8 GB (6,4 GB WAV ses + 173 MB PNG). GitHub tarayıcı yüklemesinde dosya sınırı 25 MiB olduğu için sesler sıkıştırıldı ve müzikler kısa döngülere indirildi. Orijinal dosyalar olduğu gibi korunmuştur.
 
 Lisans: tüm hakları saklıdır.
